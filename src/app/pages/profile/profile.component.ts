@@ -24,7 +24,7 @@ import { SubscriptionModalComponent } from '../../components/subscription-modal/
               <div class="w-24 h-24 rounded-full flex items-center justify-center text-4xl font-bold"
                    style="background:linear-gradient(135deg,#F562A8,#9B4FD4);color:white;
                           box-shadow:0 0 0 3px rgba(155,79,212,0.3),0 0 0 6px rgba(155,79,212,0.1);">
-                {{ user.displayName?.charAt(0).toUpperCase() || '?' }}
+                {{ user.displayName?.charAt(0)?.toUpperCase() || '?' }}
               </div>
               <div *ngIf="user.isPremium"
                    class="absolute -bottom-1 -right-1 w-8 h-8 rounded-full flex items-center justify-center"
