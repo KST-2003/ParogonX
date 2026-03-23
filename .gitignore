@@ -3,4 +3,3 @@ dist/
 .angular/
 *.log
 .DS_Store
-src/environments/environment.production.ts
